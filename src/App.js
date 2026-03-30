@@ -1,23 +1,15 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import ClassOne from "./components/ClassOne";
+import ClassTwo from "./components/ClassTwo";
+import ClassThree from "./components/ClassThree";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <h1>Log Interceptor Demo</h1>
+      <ClassOne />
+      <ClassTwo />
+      <ClassThree />
     </div>
   );
 }
